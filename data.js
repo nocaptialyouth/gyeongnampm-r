@@ -18,7 +18,8 @@
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkODkkMzgxMzUxIzExIyQxIyQzIyQ3MiQyNjEwMDIjNzEjJDEjJDgjJDgz",
         "verification":  "HIRA/공단 확인",
         "notes":  "근로복지공단 직영 산재재활 집중의료기관. 재활의학과 전문의 3명 상주.",
-        "id":  "1"
+        "id":  "1",
+        "category":  "비회복기 병원"
     },
     {
         "district":  "창원시",
@@ -39,7 +40,8 @@
         "sources":  "https://www.comwel.or.kr/comwel/comp/trmt/rein02.jsp",
         "verification":  "HIRA/공단/공식 지정 확인",
         "notes":  "보건복지부 지정 제3기 회복기 재활의료기관 (2026.03 ~ 2029.02). 근로복지공단 산재 재활인증의료기관.",
-        "id":  "2"
+        "id":  "2",
+        "category":  "회복기 지정"
     },
     {
         "district":  "창원시",
@@ -60,7 +62,8 @@
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkOTkkNTgxMzUxIzExIyQxIyQ3IyQ3OSQ0NjEwMDIjNDEjJDEjJDgjJDgz",
         "verification":  "HIRA/공단 확인",
         "notes":  "건강보험심사평가원(HIRA) 등록 기준 재활의학과 전문의 2명 상주. 전문적인 요양재활 치료실 운영.",
-        "id":  "3"
+        "id":  "3",
+        "category":  "요양병원"
     },
     {
         "district":  "창원시",
@@ -81,7 +84,8 @@
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkOTkkMzgxMzUxIzMxIyQxIyQ3IyQ3OSQyNjEwMDIjNTEjJDEjJDYjJDgz",
         "verification":  "HIRA/공식 지정 확인",
         "notes":  "보건복지부 지정 제3기 회복기 재활의료기관 (2026.03 ~ 2029.02). 재활의학과 전문의 4명 협진.",
-        "id":  "4"
+        "id":  "4",
+        "category":  "회복기 지정"
     },
     {
         "district":  "창원시",
@@ -99,10 +103,11 @@
         "dayRehab":  "확인필요",
         "address":  "경상남도 창원시 의창구 창이대로 45-45",
         "phone":  "055-270-1000",
-        "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?isNewWindow=Y\u0026isPopupYn=Y\u0026ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkODkkMzgxMzUxIzExIyQxIyQzIyQ4OSQyNjEwMDIjODEjJDEjJDIjJDgz",
+        "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?isNewWindow=Y&isPopupYn=Y&ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkODkkMzgxMzUxIzExIyQxIyQzIyQ4OSQyNjEwMDIjODEjJDEjJDIjJDgz",
         "verification":  "HIRA 확인",
         "notes":  "종합병원 개설 재활의학과. 전문의 1명 상주하여 외래 및 병동 협진 재활 진행.",
-        "id":  "5"
+        "id":  "5",
+        "category":  "비회복기 병원"
     },
     {
         "district":  "창원시",
@@ -123,7 +128,8 @@
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkODkkMzgxMzUxIzExIyQxIyQzIyQ3MiQyNjEyMjIjNjEjJDEjJDQjJDgz",
         "verification":  "HIRA 확인",
         "notes":  "대학병원급 상급종합병원 재활의학과. 전문의 3명 상주 및 다학제 협진 재활 제공.",
-        "id":  "6"
+        "id":  "6",
+        "category":  "비회복기 병원"
     },
     {
         "district":  "창원시",
@@ -144,7 +150,8 @@
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkODkkMzgxMzUxIzExIyQyIyQzIyQwMCQ0NjE0ODEjNDEjJDEjJDQjJDgz",
         "verification":  "HIRA 확인",
         "notes":  "HIRA snippet상 재활의학과 1명",
-        "id":  "7"
+        "id":  "7",
+        "category":  "비회복기 병원"
     },
     {
         "district":  "창원시",
@@ -165,7 +172,8 @@
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkOTkkNTgxMzUxIzIxIyQxIyQ1IyQ4OSQ0NjE0ODEjNTEjJDEjJDIjJDgz",
         "verification":  "HIRA 확인",
         "notes":  "HIRA상 일반병상 214, 물리치료실 7 등 표시",
-        "id":  "8"
+        "id":  "8",
+        "category":  "요양병원"
     },
     {
         "district":  "창원시",
@@ -186,7 +194,8 @@
         "sources":  "https://www.zalbon.co.kr/",
         "verification":  "공식 홈페이지 확인",
         "notes":  "재활의학과 전문의 4명 상주하여 집중적인 운동치료, 작업치료, 도수치료 프로그램 운영.",
-        "id":  "9"
+        "id":  "9",
+        "category":  "비회복기 병원"
     },
     {
         "district":  "창원시",
@@ -207,7 +216,8 @@
         "sources":  "http://www.thecityhos.com/",
         "verification":  "HIRA/공식 홈페이지 확인",
         "notes":  "건강보험심사평가원(HIRA) 등록 기준 재활의학과 전문의 2명 상주. 양·한방 협진 및 통증·도수치료실 운영.",
-        "id":  "10"
+        "id":  "10",
+        "category":  "요양병원"
     },
     {
         "district":  "창원시",
@@ -228,7 +238,8 @@
         "sources":  "http://www.happy2008.co.kr",
         "verification":  "HIRA/공식 홈페이지 확인",
         "notes":  "건강보험심사평가원(HIRA) 적정성 평가 1등급 획득 요양병원. 보바스 재활치료 및 로봇재활치료실 등 운영.",
-        "id":  "11"
+        "id":  "11",
+        "category":  "요양병원"
     },
     {
         "district":  "진주시",
@@ -249,7 +260,8 @@
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkOTkkMzgxMzUxIzIxIyQxIyQ1IyQ2MiQ0NjEwMDIjODEjJDEjJDYjJDgz",
         "verification":  "HIRA/공단/공식 지정 확인",
         "notes":  "보건복지부 지정 제3기 회복기 재활의료기관 (2026.03 ~ 2029.02). 근로복지공단 산재 재활인증의료기관.",
-        "id":  "12"
+        "id":  "12",
+        "category":  "회복기 지정"
     },
     {
         "district":  "진주시",
@@ -270,7 +282,8 @@
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMiMkNCMkMDAkMzgxMTkxIzUxIyQxIyQ1IyQ4MiQ0NjE0ODEjODEjJDEjJDYjJDgz",
         "verification":  "HIRA 확인",
         "notes":  "외래 중심",
-        "id":  "13"
+        "id":  "13",
+        "category":  "의원"
     },
     {
         "district":  "진주시",
@@ -291,7 +304,8 @@
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMiMkNCMkMDAkMzgxMTkxIzIxIyQxIyQxIyQ3OSQyNjE4MzIjNDEjJDEjJDQjJDgz",
         "verification":  "HIRA 확인",
         "notes":  "HIRA snippet 전화번호는 지역번호 없이 표기되어 055 보강",
-        "id":  "14"
+        "id":  "14",
+        "category":  "의원"
     },
     {
         "district":  "거제시",
@@ -312,7 +326,8 @@
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkOTkkMzgxMzUxIzIxIyQxIyQ1IyQ3OSQzNjEwMDIjNzEjJDEjJDgjJDgz",
         "verification":  "HIRA 확인",
         "notes":  "사회복지법인내원 직영 재활특화 병원. 재활의학과 전문의 1명 상주 및 전문 치료실 운영.",
-        "id":  "15"
+        "id":  "15",
+        "category":  "비회복기 병원"
     },
     {
         "district":  "거제시",
@@ -333,7 +348,8 @@
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMiMkNCMkMDAkNDgxOTYxIzExIyQxIyQzIyQ4OSQzNjE0ODEjODEjJDEjJDYjJDgz",
         "verification":  "HIRA 확인",
         "notes":  "외래 중심",
-        "id":  "16"
+        "id":  "16",
+        "category":  "의원"
     },
     {
         "district":  "거제시",
@@ -354,7 +370,8 @@
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkOTkkNTgxMzUxIzIxIyQxIyQ1IyQxMyQyNjEwMDIjNTEjJDEjJDYjJDgz",
         "verification":  "HIRA 확인",
         "notes":  "양·한방 협진 요양병원. 침구과, 한방재활 및 일반 물리치료실 운영.",
-        "id":  "17"
+        "id":  "17",
+        "category":  "요양병원"
     },
     {
         "district":  "거제시",
@@ -375,7 +392,8 @@
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkODkkMzgxMzUxIzExIyQxIyQzIyQ3MiQzNjE4MzIjNjEjJDEjJDgjJDgz",
         "verification":  "HIRA 확인",
         "notes":  "종합병원 물리치료실 운영. 재활의학과 전문의 상근 여부는 문의 필요.",
-        "id":  "18"
+        "id":  "18",
+        "category":  "비회복기 병원"
     },
     {
         "district":  "고성군",
@@ -396,7 +414,8 @@
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkOTkkNTgxMzUxIzIxIyQxIyQ1IyQ5OSQyNjE4MzIjODEjJDEjJDYjJDgz",
         "verification":  "HIRA 확인",
         "notes":  "요양병원 물리치료실 운영. 재활의학과 전문의 상근 여부는 문의 필요.",
-        "id":  "19"
+        "id":  "19",
+        "category":  "요양병원"
     },
     {
         "district":  "고성군",
@@ -417,7 +436,8 @@
         "sources":  "http://고성요양병원.com/",
         "verification":  "공식 홈페이지 확인",
         "notes":  "물리치료실 및 한방 요양 협진 운영. 재활의학과 전문의 진료 여부는 방문 전 대표번호로 문의 필요.",
-        "id":  "20"
+        "id":  "20",
+        "category":  "요양병원"
     },
     {
         "district":  "밀양시",
@@ -438,7 +458,8 @@
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkOTkkNTgxMzUxIzIxIyQxIyQ5IyQ3OSQyNjEwMDIjNjEjJDEjJDAjJDgz",
         "verification":  "HIRA 확인",
         "notes":  "요양병원 물리치료실 운영. 재활의학과 전문의 상근 여부는 문의 필요.",
-        "id":  "21"
+        "id":  "21",
+        "category":  "요양병원"
     },
     {
         "district":  "함안군",
@@ -459,7 +480,8 @@
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkOTkkNTgxMzUxIzIxIyQxIyQxIyQ4MiQzNjE0ODEjNDEjJDEjJDQjJDgz",
         "verification":  "HIRA 확인",
         "notes":  "요양병원 물리치료실 운영. 재활의학과 전문의 상근 여부는 문의 필요.",
-        "id":  "22"
+        "id":  "22",
+        "category":  "요양병원"
     },
     {
         "district":  "거창군",
@@ -480,7 +502,8 @@
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkOTkkNTgxMzUxIzExIyQyIyQzIyQwMCQ0NjEwMDIjNjEjJDEjJDgjJDgz",
         "verification":  "HIRA 확인",
         "notes":  "거창군립 요양병원. 일반 물리치료실 운영. 재활의학과 전문의 상근 여부는 문의 필요.",
-        "id":  "23"
+        "id":  "23",
+        "category":  "요양병원"
     },
     {
         "district":  "사천시",
@@ -501,7 +524,8 @@
         "sources":  "http://4000sione.com/",
         "verification":  "공식 홈페이지 확인",
         "notes":  "재활의학과 전문의 진료. 통증 치료 및 물리치료 전문",
-        "id":  "24"
+        "id":  "24",
+        "category":  "의원"
     },
     {
         "district":  "창녕군",
@@ -522,7 +546,8 @@
         "sources":  "http://www.kn-hospital.com/",
         "verification":  "공식 정보 확인",
         "notes":  "요양병원 물리치료실 운영. 재활의학과 전문의 상근 여부는 문의 필요.",
-        "id":  "25"
+        "id":  "25",
+        "category":  "요양병원"
     },
     {
         "district":  "창녕군",
@@ -543,7 +568,8 @@
         "sources":  "http://royalhills.kr/",
         "verification":  "공식 홈페이지 확인",
         "notes":  "양·한방 협진 요양병원. 암 수술 후 재활 및 한방재활, 도수치료실 운영.",
-        "id":  "26"
+        "id":  "26",
+        "category":  "요양병원"
     },
     {
         "district":  "의령군",
@@ -564,7 +590,8 @@
         "sources":  "HIRA 확인",
         "verification":  "HIRA 확인",
         "notes":  "의령군립 요양병원. 일반 물리치료실 운영. 재활의학과 전문의 상근 여부는 문의 필요.",
-        "id":  "27"
+        "id":  "27",
+        "category":  "요양병원"
     },
     {
         "district":  "의령군",
@@ -585,7 +612,8 @@
         "sources":  "HIRA 확인",
         "verification":  "HIRA 확인",
         "notes":  "요양병원 물리치료실 운영. 재활의학과 전문의 상근 여부는 문의 필요.",
-        "id":  "28"
+        "id":  "28",
+        "category":  "요양병원"
     },
     {
         "district":  "남해군",
@@ -606,7 +634,8 @@
         "sources":  "HIRA 확인",
         "verification":  "HIRA 확인",
         "notes":  "남해군립 요양병원. 일반 물리치료실 운영. 재활의학과 전문의 상근 여부는 문의 필요.",
-        "id":  "29"
+        "id":  "29",
+        "category":  "요양병원"
     },
     {
         "district":  "하동군",
@@ -627,7 +656,8 @@
         "sources":  "HIRA 확인",
         "verification":  "HIRA 확인",
         "notes":  "일반 병원 물리치료실 운영. 재활의학과 전문의 상근 여부는 문의 필요.",
-        "id":  "30"
+        "id":  "30",
+        "category":  "요양병원"
     },
     {
         "district":  "산청군",
@@ -648,7 +678,8 @@
         "sources":  "HIRA 확인",
         "verification":  "HIRA 확인",
         "notes":  "요양병원 물리치료실 운영. 재활의학과 전문의 상근 여부는 문의 필요.",
-        "id":  "31"
+        "id":  "31",
+        "category":  "요양병원"
     },
     {
         "district":  "함양군",
@@ -669,7 +700,8 @@
         "sources":  "http://hysungsim.com/",
         "verification":  "공식 홈페이지 확인",
         "notes":  "함양 지역 병원. 일반 물리치료실 운영. 재활의학과 전문의 상근 여부는 문의 필요.",
-        "id":  "32"
+        "id":  "32",
+        "category":  "비회복기 병원"
     },
     {
         "district":  "합천군",
@@ -690,7 +722,8 @@
         "sources":  "HIRA 확인",
         "verification":  "HIRA 확인",
         "notes":  "요양병원 물리치료실 운영. 재활의학과 전문의 상근 여부는 문의 필요.",
-        "id":  "33"
+        "id":  "33",
+        "category":  "요양병원"
     },
     {
         "district":  "합천군",
@@ -711,7 +744,8 @@
         "sources":  "HIRA 확인",
         "verification":  "HIRA 확인",
         "notes":  "요양병원 물리치료실 운영. 재활의학과 전문의 상근 여부는 문의 필요.",
-        "id":  "34"
+        "id":  "34",
+        "category":  "요양병원"
     },
     {
         "district":  "김해시",
@@ -732,7 +766,8 @@
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkODkkMzgxMzUxIzExIyQxIyQzIyQ2MiQ0NjEwMDIjNjEjJDEjJDQjJDgz",
         "verification":  "HIRA 확인",
         "notes":  "HIRA에서 재활의학과 전문의 1명 확인. 입원재활 세부 운영은 전화확인 필요",
-        "id":  "35"
+        "id":  "35",
+        "category":  "비회복기 병원"
     },
     {
         "district":  "김해시",
@@ -753,7 +788,8 @@
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkOTkkMzgxMzUxIzIxIyQxIyQ1IyQ4OSQyNjEwMDIjNDEjJDEjJDgjJDgz",
         "verification":  "HIRA 검색결과 확인",
         "notes":  "검색결과상 재활의학과(1) 표기. HIRA 세부 전문의 현황 재확인 권장",
-        "id":  "36"
+        "id":  "36",
+        "category":  "비회복기 병원"
     },
     {
         "district":  "김해시",
@@ -774,7 +810,8 @@
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMiMkNCMkMDAkNDgxMzUxIzMxIyQxIyQ3IyQ5MiQ0NjE0ODEjODEjJDEjJDIjJDgz",
         "verification":  "HIRA 확인",
         "notes":  "전문의 수는 세부 진료과목 현황 재확인 필요",
-        "id":  "37"
+        "id":  "37",
+        "category":  "의원"
     },
     {
         "district":  "김해시",
@@ -786,7 +823,7 @@
         "careType":  "입원재활/외래재활",
         "conditions":  "뇌졸중, 뇌손상, 척수손상, 파킨슨, 근골격계, 로봇재활, 일상생활동작",
         "specialty":  "재활치료센터/로봇재활",
-        "recovery":  "제3기 지정",
+        "recovery":  "지정(제3기)",
         "workersComp":  "산재 재활인증기관 확인(근로복지공단)",
         "autoInsurance":  "확인필요",
         "dayRehab":  "확인필요",
@@ -795,7 +832,8 @@
         "sources":  "https://www.rebom.or.kr/ / https://www.comwel.or.kr/comwel/comp/trmt/rein02.jsp",
         "verification":  "공식+공단 확인",
         "notes":  "보건복지부 지정 제3기 회복기 재활의료기관 (2026.03 ~ 2029.02). 근로복지공단 산재재활인증의료기관.",
-        "id":  "38"
+        "id":  "38",
+        "category":  "회복기 지정"
     },
     {
         "district":  "김해시",
@@ -816,7 +854,8 @@
         "sources":  "https://www.ghhansol.co.kr/ / https://ddoga.co.kr/ltch/13/JDQ4MTYyMiM4MSMkMSMkNCMkOTkkNTgxMzUxIzExIyQxIyQzIyQ5MiQyNjE0ODEjNDEjJDEjJDgjJDgz/W01",
         "verification":  "공식+요양정보 확인",
         "notes":  "기관 홈페이지에 뇌손상/척수손상/로봇재활 등 표기, 전문의 수는 HIRA 재확인 권장",
-        "id":  "39"
+        "id":  "39",
+        "category":  "요양병원"
     },
     {
         "district":  "김해시",
@@ -837,7 +876,8 @@
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkOTkkNTgxMzUxIzIxIyQxIyQ1IyQ4OSQzNjE4MzIjNjEjJDEjJDAjJDgz",
         "verification":  "HIRA 확인",
         "notes":  "요양병원 물리치료실 운영. 재활의학과 전문의 상근 여부는 문의 필요.",
-        "id":  "40"
+        "id":  "40",
+        "category":  "요양병원"
     },
     {
         "district":  "김해시",
@@ -858,7 +898,8 @@
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkOTkkMzgxMzUxIzIxIyQxIyQ5IyQ3OSQyNjEyMjIjODEjJDEjJDYjJDgz",
         "verification":  "HIRA 확인",
         "notes":  "일반 병원 물리치료실 운영. 재활의학과 전문의 상근 여부는 문의 필요.",
-        "id":  "41"
+        "id":  "41",
+        "category":  "비회복기 병원"
     },
     {
         "district":  "양산시",
@@ -876,10 +917,11 @@
         "dayRehab":  "외래/입원 중심",
         "address":  "경상남도 양산시 물금읍 금오로 20",
         "phone":  "055-360-1000",
-        "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?isNewWindow=Y\u0026isPopupYn=Y\u0026ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkODkkMzgxMzUxIzExIyQxIyQzIyQ3MiQyNjE0ODEjODEjJDEjJDYjJDgz",
+        "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?isNewWindow=Y&isPopupYn=Y&ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkODkkMzgxMzUxIzExIyQxIyQzIyQ3MiQyNjE0ODEjODEjJDEjJDYjJDgz",
         "verification":  "HIRA 확인",
         "notes":  "전문의 수는 HIRA 진료과목 세부현황 재확인 필요",
-        "id":  "42"
+        "id":  "42",
+        "category":  "비회복기 병원"
     },
     {
         "district":  "양산시",
@@ -900,7 +942,8 @@
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkOTkkMzgxMzUxIzMxIyQxIyQzIyQ4OSQzNjE0ODEjODEjJDEjJDYjJDgz / https://my-doctor.io/hospital/deptHub/region/재활의학과-경남-양산시",
         "verification":  "HIRA+검색결과 확인",
         "notes":  "검색결과상 재활의학과 전문의 2명. HIRA 세부 재확인 권장",
-        "id":  "43"
+        "id":  "43",
+        "category":  "비회복기 병원"
     },
     {
         "district":  "양산시",
@@ -921,7 +964,8 @@
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkOTkkNTgxMzUxIzIxIyQxIyQ1IyQwMyQ0NjEwMDIjNDEjJDEjJDgjJDgz",
         "verification":  "HIRA 확인",
         "notes":  "HIRA상 재활의학과 전문의 1명 확인",
-        "id":  "44"
+        "id":  "44",
+        "category":  "요양병원"
     },
     {
         "district":  "양산시",
@@ -942,7 +986,8 @@
         "sources":  "https://yangsani.co.kr/ / https://doctorindex.co.kr/clinic/경상남도-양산시-양산아이재활의학과의원/",
         "verification":  "공식+공공데이터",
         "notes":  "2025.05.13 개설 자료. HIRA 최신개설상태 재확인 필요",
-        "id":  "45"
+        "id":  "45",
+        "category":  "의원"
     },
     {
         "district":  "양산시",
@@ -960,10 +1005,11 @@
         "dayRehab":  "확인필요",
         "address":  "경남 양산시 물금읍 청운로 349",
         "phone":  "055-785-0000",
-        "sources":  "https://www.kmspecialist.org/community/bbs/kmspecialist.php?guest=true\u0026mb_id=soal86 / https://yangsan.thezoneh.com/kwa-40122",
+        "sources":  "https://www.kmspecialist.org/community/bbs/kmspecialist.php?guest=true&mb_id=soal86 / https://yangsan.thezoneh.com/kwa-40122",
         "verification":  "전문의 공식 확인",
         "notes":  "한방재활의학과 전문의 김형구 표기. 의과 재활의학과와 구분 필요",
-        "id":  "46"
+        "id":  "46",
+        "category":  "한방"
     },
     {
         "district":  "양산시",
@@ -981,9 +1027,10 @@
         "dayRehab":  "확인필요",
         "address":  "경남 양산시 물금읍 금오로 20",
         "phone":  "055-360-5555",
-        "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?isNewWindow=Y\u0026ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkMTMkMzgxMTkxIzExIyQxIyQzIyQ5OSQ0NjE0ODEjNDEjJDEjJDQjJDgz",
+        "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?isNewWindow=Y&ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkMTMkMzgxMTkxIzExIyQxIyQzIyQ5OSQ0NjE0ODEjNDEjJDEjJDQjJDgz",
         "verification":  "HIRA 확인",
         "notes":  "한방병원으로 의과 재활의학과 전문의와 별도 구분",
-        "id":  "47"
+        "id":  "47",
+        "category":  "한방"
     }
 ];
